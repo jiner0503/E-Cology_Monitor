@@ -25,8 +25,7 @@ from bs4 import BeautifulSoup
 # ════════════════════════════════════════
 #  配置区（请修改 WECOM_WEBHOOK_URL）
 # ════════════════════════════════════════
-WECOM_WEBHOOK_URL = "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=6dbf7d3b-1a8b-4d50-afd8-8b85729748ac"
-
+WECOM_WEBHOOK_URL = "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=YOUR_KEY_HERE"
 # 状态文件（存储上一轮已知版本）
 STATE_FILE = Path(__file__).parent / ".weaver_e10_state.json"
 
